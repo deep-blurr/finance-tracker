@@ -2,7 +2,7 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-#include <nlohmann/json.hpp>
+#include "json.hpp"
 #include <fstream>
 
 using json = nlohmann::json;
