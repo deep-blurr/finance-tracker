@@ -85,3 +85,8 @@ TransactionStore::tagBreakdown(int year, int month) const {
     std::vector<std::pair<std::string, double>> result(totals.begin(), totals.end());
     return result;
 }
+
+void TransactionStore::addLoadedTransaction(Transaction&& t) {
+    nextId = std::max(nextId, t.id +1);
+    transactions.push_back(std::move(t));
+}

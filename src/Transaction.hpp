@@ -20,11 +20,12 @@ struct Transaction {
         std::string vendor_,
         std::vector<std::string> tags_ = {},
         std::optional<std::string> description_ = std::nullopt);
-        
+
     std::string formattedDate() const;
     std::string toString() const;
     bool hasTag(const std::string& tag) const;
 
     bool operator<(const Transaction& other) const;
     bool operator==(const Transaction& other) const;
+    void print() const;
 };

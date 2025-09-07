@@ -25,5 +25,6 @@ public:
     double monthlyTotal(int year, int month) const;
     std::vector<std::pair<std::string, double>> tagBreakdown(int year, int month) const;
 
+    void addLoadedTransaction(Transaction&& t);
     const std::vector<Transaction>& getAll() const { return transactions;}
 };
